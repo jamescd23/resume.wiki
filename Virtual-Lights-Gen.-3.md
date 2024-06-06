@@ -10,4 +10,4 @@ The simulation is loaded using a database - development or production. All modul
 
 The underlying platform also serves as the next-generation operational simulators, small WinForm applications used to check for memory leaks and resource contention.
 
-Virtual Lights 3 (VL3) was started on .NET 4.8 as a WPF application. Over time it transitioned to .NET 6 and .NET 8, exploiting new runtime and language features to keep the simulation performant.
+Virtual Lights 3 (VL3) was started on .NET 4.8 as a WPF application. Over time it transitioned to .NET 6 and .NET 8, exploiting new runtime and language features to keep the simulation performant. I started this platform in 2021, and continue as it's primary engineer today. Another engineer has taken over the front-end development.
