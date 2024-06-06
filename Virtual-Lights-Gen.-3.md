@@ -4,9 +4,14 @@ Virtual Lights 1 and Virtual Lights 2 were device emulation applications develop
 * Devices had to be created and laid out manually.
 This made debugging production problems troublesome and tedious. 
 
-The simulation is loaded using a database - development or production. All modules are loaded into the simulation automatically, and organized into the same hierarchy the system is configured for. The specific type of module - make and model - are inferred from the database. Scanners are also optionally loaded into the model, reducing the need for yet another tool to simulate a system.
+The simulation is loaded using a database - development or production. All modules are loaded into the simulation automatically, and organized into the same hierarchy the system is configured for. The specific type of module - make and model - are inferred from the database. 
 
 ![image](https://github.com/jamescd23/resume/assets/5923964/f6b2d380-2dfa-4e20-ab75-7bdadd4bc1d1)
+The solution scales into the tens-of-thousands of modules, with WPF and memory constraints being the primary bottlenecks.
+
+Scanners are also optionally loaded into the model, reducing the need for yet another tool to simulate a system:
+![image](https://github.com/jamescd23/resume/assets/5923964/afa1542f-1a35-437a-9b13-2ce0982c4e18)
+
 
 The underlying platform also serves as the next-generation operational simulators, small WinForm applications used to check for memory leaks and resource contention.
 
