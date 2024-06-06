@@ -1,4 +1,4 @@
-The original implementation of Virtual Lights was developed in Java 7 using JavaFx for a UI, circa 2013. This version only supported a single hardware set.
+The original implementation of a Virtual Lights concept was developed in Java 7 using JavaFx for a UI, circa 2013. This version only supported a single hardware set.
 
 ![image](https://github.com/jamescd23/resume/assets/5923964/66eec588-de3f-4e0f-8a9d-1bbcc3faae7c)
 
